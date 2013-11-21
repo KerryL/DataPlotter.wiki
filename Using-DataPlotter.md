@@ -161,8 +161,11 @@ TODO
 * SHIFT + click-and-drag is similar, and similarly broken (both right and left click work with CTRL and SHIFT, but right click still displays context menu, which isn't right)
 * Double-click to create a cursor
 
+![Prior to Zoom](http://i.imgur.com/Rcr3ORy.png)
+![After Zoom](http://i.imgur.com/hH84AFn.png)
+
 ## Select Data Dialog
-TODO:  Insert image
+![Select Data Dialog](http://i.imgur.com/eRtW6nw.png)
 
 The **Select Data** dialog gives the users the opportunity to specify which of the columns of data contained in a file should be plotted.  The **Select All** button can be used to toggle the selection of curves to plot between _all_ and _none_.  The **Remove Existing Curves** check box specifies whether or not the data currently plotted should be removed prior to importing new data, or if the new data should be plotted along side of the existing data.
 
