@@ -1,15 +1,15 @@
 ### Table of Contents
 * [Main Screen](Using-DataPlotter#main-screen)
 * [Select Data Dialog](Using-DataPlotter#select-data-dialog)
-* [Create Signal Dialog](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#create-signal-dialog)
-* [Frequency Response Dialog](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#frequency-response-dialog)
-* [Filter Dialog](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#filter-dialog)
-* [Fast Fourier Transform Dialog](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#fast-fourier-transform-dialog)
-* [Channel Operations](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#channel-operations)
-* [Math Channels](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#math-channels)
-* [Time Units](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#time-units)
-* [Curve Fitting](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#curve-fitting)
-* [Custom File Formats](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#custom-file-formats)
+* [Create Signal Dialog](Using-DataPlotter#create-signal-dialog)
+* [Frequency Response Dialog](Using-DataPlotter#frequency-response-dialog)
+* [Filter Dialog](Using-DataPlotter#filter-dialog)
+* [Fast Fourier Transform Dialog](Using-DataPlotter#fast-fourier-transform-dialog)
+* [Channel Operations](Using-DataPlotter#channel-operations)
+* [Math Channels](Using-DataPlotter#math-channels)
+* [Time Units](Using-DataPlotter#time-units)
+* [Curve Fitting](Using-DataPlotter#curve-fitting)
+* [Custom File Formats](Using-DataPlotter#custom-file-formats)
 
 ## Main Screen
 TODO:  Insert image
@@ -18,23 +18,23 @@ This is the main screen in DataPlotter.  Here, you can select categories using t
 
 ### Buttons
 
-The **Open** displays a dialog that allows you to open a file.  Alternatively, files may be opened by dragging and dropping them onto the DataPlotter window.  After a file has been selected, the user will be presented with the [**Select Data** dialog](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#select-data-dialog).
+The **Open** displays a dialog that allows you to open a file.  Alternatively, files may be opened by dragging and dropping them onto the DataPlotter window.  After a file has been selected, the user will be presented with the [**Select Data** dialog](Using-DataPlotter#select-data-dialog).
 
 The **Auto Scale** button rescales the plot axes to fit all data.
 
 If a curve is selected in the curve list at the bottom of the main window, the **Remove** button can be used to remove it.
 
-The **Reload Data** button can be used to bypass the **Open** button and reload the data from the last file loaded.  The user will still be prompted with the [**Select Data** dialog](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#select-data-dialog).
+The **Reload Data** button can be used to bypass the **Open** button and reload the data from the last file loaded.  The user will still be prompted with the [**Select Data** dialog](Using-DataPlotter#select-data-dialog).
 
 ### Context Menus
 
 Most of the functionality of DataPlotter is accessed by right-clicking to pop-up a context menu.  There are several areas where a different set of options is provided in the menu:
 
-* [Plot Area](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#plot-area)
-* [Plot Axes](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#plot-axes)
-* [Curve List Headings](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#curve-list-headings)
-* [Curve List (X-Axis Row)](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#curve-list-x-axis-row)
-* [Curve List (Curve Rows)](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#curve-list-curve-rows)
+* [Plot Area](Using-DataPlotter#plot-area)
+* [Plot Axes](Using-DataPlotter#plot-axes)
+* [Curve List Headings](Using-DataPlotter#curve-list-headings)
+* [Curve List (X-Axis Row)](Using-DataPlotter#curve-list-x-axis-row)
+* [Curve List (Curve Rows)](Using-DataPlotter#curve-list-curve-rows)
 
 #### Plot Area
 Right-clicking on the plot area will display a context menu with the following options:
@@ -43,7 +43,7 @@ Right-clicking on the plot area will display a context menu with the following o
 Copies the current plot image to the clipboard.  Using platform-dependent shortcut keys will achieve the same result.
 
 ##### Paste
-Pastes text data as plot curves.  If valid data is contained in the clipboard text buffer, the [**Select Data** dialog](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#select-data-dialog) will be displayed.  Using platform-dependent shortcut keys will achieve the same result.
+Pastes text data as plot curves.  If valid data is contained in the clipboard text buffer, the [**Select Data** dialog](Using-DataPlotter#select-data-dialog) will be displayed.  Using platform-dependent shortcut keys will achieve the same result.
 
 ##### Write Image Data File
 Displays a **Save As** dialog, asking where and in what format the image file should be saved.
@@ -55,7 +55,7 @@ Exports all of the current plot data to a text file in the specified format.
 Toggles the gridlines associated with all axes.  These changes are not stored and so do not persist.
 
 ##### Auto Scale
-Same as clicking [the Auto Scale button](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#buttons).
+Same as clicking [the Auto Scale button](Using-DataPlotter#buttons).
 
 ##### Set Background Color
 Displays a color-selection dialog permitting the user to choose a different background color.  These changes are not stored and so do not persist.
@@ -89,7 +89,7 @@ Displays an input box permitting the user to edit the text used to describe the 
 Right-clicking on the headings of the curve list will display the following menu item, even if no data is currently plotted.
 
 ##### Create Signal
-Displays the [Create Signal dialog](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#create-signal-dialog).
+Displays the [Create Signal dialog](Using-DataPlotter#create-signal-dialog).
 
 ***
 
@@ -97,16 +97,16 @@ Displays the [Create Signal dialog](https://github.com/KerryL/DataPlotter/wiki/U
 Right-clicking on the entry for the x-axis in the curve list will display a menu with the following entries:
 
 ##### Add Math Channel
-Displays an input box allowing the user to [define a math channel](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#math-channels).
+Displays an input box allowing the user to [define a math channel](Using-DataPlotter#math-channels).
 
 ##### Frequency Response
-Displays the [Frequency Response dialog](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#frequency-response-dialog).
+Displays the [Frequency Response dialog](Using-DataPlotter#frequency-response-dialog).
 
 ##### Create Signal
-Displays the [Create Signal dialog](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#create-signal-dialog).
+Displays the [Create Signal dialog](Using-DataPlotter#create-signal-dialog).
 
 ##### Set Time Units
-Displays an input box allowing the user to [specify the time units](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#time-units).
+Displays an input box allowing the user to [specify the time units](Using-DataPlotter#time-units).
 
 ***
 
@@ -114,40 +114,40 @@ Displays an input box allowing the user to [specify the time units](https://gith
 Right-clicking on an entry for a specific curve in the curve list will display a menu with the following entries:
 
 ##### Add Math Channel
-Displays an input box allowing the user to [define a math channel](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#math-channels).
+Displays an input box allowing the user to [define a math channel](Using-DataPlotter#math-channels).
 
 ##### Frequency Response
-Displays the [Frequency Response dialog](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#frequency-response-dialog).
+Displays the [Frequency Response dialog](Using-DataPlotter#frequency-response-dialog).
 
 ##### Create Signal
-Displays the [Create Signal dialog](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#create-signal-dialog).
+Displays the [Create Signal dialog](Using-DataPlotter#create-signal-dialog).
 
 ##### Plot Derivative
-Plots the [derivative of the selected curve](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#derivative).
+Plots the [derivative of the selected curve](Using-DataPlotter#derivatives).
 
 ##### Plot Integral
-Plots the [integral of the selected curve](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#integral).
+Plots the [integral of the selected curve](Using-DataPlotter#integrals).
 
 ##### Plot RMS
-Plots the [root-mean-square of the selected curve](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#rms).
+Plots the [root-mean-square of the selected curve](Using-DataPlotter#root-mean-square).
 
 ##### Plot FFT
-Displays the [Fast Fourier Transform dialog](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#fast-fourier-transform-dialog).
+Displays the [Fast Fourier Transform dialog](Using-DataPlotter#fast-fourier-transform-dialog).
 
 ##### Plot Time-Shifted
-Prompts the user to enter the deisired time-shift, then plots the [selected curve shifted to the right or left, as specified](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#time-shift).
+Prompts the user to enter the desired time-shift, then plots the [selected curve shifted to the right or left, as specified](Using-DataPlotter#time-shifting).
 
 ##### Plot Bit
-[Extracts a specific bit](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#bit) from the curve and plots its value.
+[Extracts a specific bit](Using-DataPlotter#extracting-bits) from the curve and plots its value.
 
 ##### Filter Curve
-Displays the [Filter dialog](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#filter-dialog).
+Displays the [Filter dialog](Using-DataPlotter#filter-dialog).
 
 ##### Fit Curve
-Displays a dialog asking for the user to describe the model, then [generates a linear regression to fit the data](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#curve-fitting).
+Displays a dialog asking for the user to describe the model, then [generates a linear regression to fit the data](Using-DataPlotter#curve-fitting).
 
 ##### Remove Curve
-Same as clicking [the Remove button](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#buttons).
+Same as clicking [the Remove button](Using-DataPlotter#buttons).
 
 ***
 
@@ -207,11 +207,11 @@ TODO:  Insert image
 
 ## Channel Operations
 
-### Plot Derivative <a name="derivative">
-### Plot Integral <a name="integral">
-### Plot Root-Mean-Square (RMS) <a name="rms">
-### Plot Time-Shifted <a name="time-shift">
-### Plot Bit <a name="bit">
+### Derivatives
+### Integrals
+### Root-Mean-Square
+### Time-Shifting
+### Extracting Bits
 
 ## Math Channels
 
