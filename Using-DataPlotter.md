@@ -167,7 +167,7 @@ TODO:  Insert image
 The **Select Data** dialog gives the users the opportunity to specify which of the columns of data contained in a file should be plotted.  The **Select All** button can be used to toggle the selection of curves to plot between _all_ and _none_.  The **Remove Existing Curves** check box specifies whether or not the data currently plotted should be removed prior to importing new data, or if the new data should be plotted along side of the existing data.
 
 ## Create Signal Dialog
-TODO:  Insert image
+![Create Signal Dialog](http://i.imgur.com/yHs8VsP.png)
 
 For convenience, it is possible to generate data for some common signal types from within DataPlotter.  To create a new signal, right-click on any row in the curve list, or the curve list heading, and select [**Create Signal**](Using-DataPlotter#create-signal).
 
@@ -198,13 +198,13 @@ TODO
 TODO
 
 ## Frequency Response Dialog
-TODO:  Insert image
+![Frequency Response Filter Dialog](http://i.imgur.com/AMAQAmL.png)
 
 ## Filter Dialog
-TODO:  Insert image
+![Filter Dialog](http://i.imgur.com/HUXHWvJ.png)
 
 ## Fast Fourier Transform Dialog
-TODO:  Insert image
+![FFT Dialog](http://i.imgur.com/gRSNwcL.png)
 
 ## Channel Operations
 
