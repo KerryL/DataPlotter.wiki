@@ -51,7 +51,7 @@ Right-clicking on the plot area will display a context menu with the following o
 #### Plot Axes
 Right-clicking on one of the plot axes will display a context menu with the following options:
 
-* Toggle Axis Gridlines
+##### Toggle Axis Gridlines
 * Auto Scale Axis
 * Set Range
 * Logarithmic Scale
