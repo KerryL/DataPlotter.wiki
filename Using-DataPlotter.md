@@ -63,6 +63,8 @@ Displays a color-selection dialog permitting the user to choose a different back
 ##### Set Gridline Color
 Displays a color-selection dialog permitting the user to choose a different gridline color.  These changes are not stored and so do not persist.
 
+***
+
 #### Plot Axes
 Right-clicking on one of the plot axes will display a context menu with the following options:
 
@@ -81,36 +83,83 @@ If the plotted data contains only positive values on the selected axis, the axis
 ##### Edit Label
 Displays an input box permitting the user to edit the text used to describe the selected axis.
 
+***
+
 #### Curve List Headings
-* Create Signal
+Right-clicking on the headings of the curve list will display the following menu item, even if no data is currently plotted.
+
+##### Create Signal
+Displays the [Create Signal dialog](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#create-signal-dialog).
+
+***
 
 #### Curve List (X-Axis Row)
-* Add Math Channel
-* Frequency Response
-* Create Signal
-* Set Time Units
+Right-clicking on the entry for the x-axis in the curve list will display a menu with the following entries:
+
+##### Add Math Channel
+Displays an input box allowing the user to [define a math channel](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#math-channels).
+
+##### Frequency Response
+Displays the [Frequency Response dialog](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#frequency-response-dialog).
+
+##### Create Signal
+Displays the [Create Signal dialog](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#create-signal-dialog).
+
+##### Set Time Units
+Displays an input box allowing the user to [specify the time units](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#time-units).
+
+***
 
 #### Curve List (Curve Rows)
-* Add Math Channel
-* Frequency Response
-* Create Signal
-* Plot Derivative
-* Plot Integral
-* Plot RMS
-* Plot FFT
-* Plot Time-Shifted
-* Plot Bit
-* Filter Curve
-* Fit Curve
-* Remove Curve
+Right-clicking on an entry for a specific curve in the curve list will display a menu with the following entries:
+
+##### Add Math Channel
+Displays an input box allowing the user to [define a math channel](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#math-channels).
+
+##### Frequency Response
+Displays the [Frequency Response dialog](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#frequency-response-dialog).
+
+##### Create Signal
+Displays the [Create Signal dialog](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#create-signal-dialog).
+
+##### Plot Derivative
+Plots the [derivative of the selected curve](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#derivative).
+
+##### Plot Integral
+Plots the [integral of the selected curve](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#integral).
+
+##### Plot RMS
+Plots the [root-mean-square of the selected curve](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#rms).
+
+##### Plot FFT
+Displays the [Fast Fourier Transform dialog](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#fast-fourier-transform-dialog).
+
+##### Plot Time-Shifted
+Prompts the user to enter the deisired time-shift, then plots the [selected curve shifted to the right or left, as specified](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#time-shift).
+
+##### Plot Bit
+[Extracts a specific bit](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#derivative) from the curve and plots its value.
+
+##### Filter Curve
+Displays the [Filter dialog](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#filter-dialog).
+
+##### Fit Curve
+Displays a dialog asking for the user to describe the model, then [generates a linear regression to fit the data](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#curve-fitting).
+
+##### Remove Curve
+Same as clicking [the Remove button](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#buttons).
+
+***
 
 ### Mouse Plot Interactions
+TODO
 
 * Click-and-drag to pan
 * Right-click-and-drag to zoom to box
 * Middle-click to undo zoom
 * CTRL + click-and-drag to zoom, left and bottom fixed?  (Buggy, also, zoom stack broken by this)
 * SHIFT + click-and-drag is similar, and similarly broken (both right and left click work with CTRL and SHIFT, but right click still displays context menu, which isn't right)
+* Double-click to create a cursor
 
 ## Select Data Dialog
 TODO:  Insert image
@@ -121,15 +170,31 @@ The **Select Data** dialog gives the users the opportunity to specify which of t
 TODO:  Insert image
 
 Note that some fields change name, depending on type selection
+TODO
 
 ### Step
+TODO
+
 ### Ramp
+TODO
+
 ### Sinusoid
+TODO
+
 ### Square
+TODO
+
 ### Triangle
+TODO
+
 ### Sawtooth
+TODO
+
 ### Chirp
+TODO
+
 ### White Noise
+TODO
 
 ## Frequency Response Dialog
 TODO:  Insert image
@@ -142,16 +207,21 @@ TODO:  Insert image
 
 ## Channel Operations
 
-### Plot Derivative
-### Plot Integral
-### Plot Root-Mean-Square (RMS)
-### Plot Time-Shifted
-### Plot Bit
+### Plot Derivative <a name="derivative">
+### Plot Integral <a name="integral">
+### Plot Root-Mean-Square (RMS) <a name="rms">
+### Plot Time-Shifted <a name="time-shift">
+### Plot Bit <a name="bit">
 
 ## Math Channels
 
+TODO:  Specify codes that work (log, int, ddt, etc.)
+
 ## Time Units
+TODO
 
 ## Curve Fitting
+TODO
 
 ## Custom File Formats
+TODO
