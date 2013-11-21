@@ -218,10 +218,10 @@ TODO:  Insert image
 TODO:  Specify codes that work (log, int, ddt, etc.)
 
 ## Time Units
-TODO
+For some operations, like [filtering](Using-DataPlotter#filter-dialog) and [Fourier Transforms](Using-DataPlotter#fast-fourier-transform-dialog), the units of the x-axis data must be know (and must be units of time).  If DataPlotter was unable to determine the time units while parsing the input file, or if the determined units are incorrect, the user can manually set the time units by right-clicking on the entry in the curve list corresponding to the time data, and choosing [**Set Time Units**](Using-DataPlotter#set-time-units).
 
 ## Curve Fitting
-TODO
+Currently DataPlotter's curve fitting functionality is simplistic, and only support models that take the form of polynomials.  To fit a polynomial to a data series, right-click on the row of the curve list corresponding to the desired curve, and choose [Fit Curve](Using-DataPlotter#fit-curve).  The user will be prompted with to enter the order of the polynomial model.  The [linear least squares](http://en.wikipedia.org/wiki/Least_squares) fit to the data will be added to the plot as another curve.
 
 ## Custom File Formats
 TODO
