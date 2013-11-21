@@ -37,10 +37,50 @@ Most of the functionality of DataPlotter is accessed by right-clicking to pop-up
 * [Curve List (Curve Rows)](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#curve-list-curve-rows)
 
 #### Plot Area
+Right-clicking on the plot area will display a context menu with the following options:
+
+* Copy
+* Paste
+* Write Image Data File
+* Export Data
+* Toggle Gridlines
+* Auto Scale
+* Set Background Color
+* Set Gridline Color
+
 #### Plot Axes
+Right-clicking on one of the plot axes will display a context menu with the following options:
+
+* Toggle Axis Gridlines
+* Auto Scale Axis
+* Set Range
+* Logarithmic Scale
+If the plotted data contains only positive values on the selected axis,
+Checkable item
+* Edit Label
+
 #### Curve List Headings
+* Create Signal
+
 #### Curve List (X-Axis Row)
+* Add Math Channel
+* Frequency Response
+* Create Signal
+* Set Time Units
+
 #### Curve List (Curve Rows)
+* Add Math Channel
+* Frequency Response
+* Create Signal
+* Plot Derivative
+* Plot Integral
+* Plot RMS
+* Plot FFT
+* Plot Time-Shifted
+* Plot Bit
+* Filter Curve
+* Fit Curve
+* Remove Curve
 
 ### Mouse Plot Interactions
 
