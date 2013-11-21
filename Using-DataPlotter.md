@@ -169,8 +169,9 @@ The **Select Data** dialog gives the users the opportunity to specify which of t
 ## Create Signal Dialog
 TODO:  Insert image
 
-Note that some fields change name, depending on type selection
-TODO
+For convenience, it is possible to generate data for some common signal types from within DataPlotter.  To create a new signal, right-click on any row in the curve list, or the curve list heading, and select [**Create Signal**](Using-DataPlotter#create-signal).
+
+The supported signal types are listed below, along with the corresponding parameters required to define the curve.  Note that as different types are selected different text boxes will become enabled or disabled, and some text boxes will have different meanings (text box labels will change).
 
 ### Step
 TODO
