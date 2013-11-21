@@ -28,13 +28,27 @@ The **Reload Data** button can be used to bypass the **Open** button and reload 
 
 ### Context Menus
 
-* Plot Area
+Most of the functionality of DataPlotter is accessed by right-clicking to pop-up a context menu.  There are several areas where a different set of options is provided in the menu:
 
-* Plot Axes
+* [Plot Area](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#plot-area)
+* [Plot Axes](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#plot-axes)
+* [Curve List Headings](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#curve-list-headings)
+* [Curve List (X-Axis Row)](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#curve-list-x-axis-row)
+* [Curve List (Curve Rows)](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#curve-list-curve-rows)
 
-* Curve List Headings
+#### Plot Area
+#### Plot Axes
+#### Curve List Headings
+#### Curve List (X-Axis Row)
+#### Curve List (Curve Rows)
 
-* Curve List
+### Mouse Plot Interactions
+
+* Click-and-drag to pan
+* Right-click-and-drag to zoom to box
+* Middle-click to undo zoom
+* CTRL + click-and-drag to zoom, left and bottom fixed?  (Buggy, also, zoom stack broken by this)
+* SHIFT + click-and-drag is similar, and similarly broken (both right and left click work with CTRL and SHIFT, but right click still displays context menu, which isn't right)
 
 ## Select Data Dialog
 TODO:  Insert image
@@ -43,6 +57,17 @@ The **Select Data** dialog gives the users the opportunity to specify which of t
 
 ## Create Signal Dialog
 TODO:  Insert image
+
+Note that some fields change name, depending on type selection
+
+### Step
+### Ramp
+### Sinusoid
+### Square
+### Triangle
+### Sawtooth
+### Chirp
+### White Noise
 
 ## Frequency Response Dialog
 TODO:  Insert image
