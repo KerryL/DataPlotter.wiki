@@ -1,6 +1,6 @@
 ### Table of Contents
-* [Main Screen](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#main-screen)
-* [Select Data Dialog](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#select-data-dialog)
+* [Main Screen](#main-screen)
+* [Select Data Dialog](#select-data-dialog)
 * [Create Signal Dialog](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#create-signal-dialog)
 * [Frequency Response Dialog](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#frequency-response-dialog)
 * [Filter Dialog](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#filter-dialog)
