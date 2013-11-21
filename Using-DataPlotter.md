@@ -39,25 +39,47 @@ Most of the functionality of DataPlotter is accessed by right-clicking to pop-up
 #### Plot Area
 Right-clicking on the plot area will display a context menu with the following options:
 
-* Copy
-* Paste
-* Write Image Data File
-* Export Data
-* Toggle Gridlines
-* Auto Scale
-* Set Background Color
-* Set Gridline Color
+##### Copy
+Copies the current plot image to the clipboard.  Using platform-dependent shortcut keys will achieve the same result.
+
+##### Paste
+Pastes text data as plot curves.  If valid data is contained in the clipboard text buffer, the [**Select Data** dialog](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#select-data-dialog) will be displayed.  Using platform-dependent shortcut keys will achieve the same result.
+
+##### Write Image Data File
+Displays a **Save As** dialog, asking where and in what format the image file should be saved.
+
+##### Export Data
+Exports all of the current plot data to a text file in the specified format.
+
+##### Toggle Gridlines
+Toggles the gridlines associated with all axes.  These changes are not stored and so do not persist.
+
+##### Auto Scale
+Same as clicking [the Auto Scale button](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#buttons).
+
+##### Set Background Color
+Displays a color-selection dialog permitting the user to choose a different background color.  These changes are not stored and so do not persist.
+
+##### Set Gridline Color
+Displays a color-selection dialog permitting the user to choose a different gridline color.  These changes are not stored and so do not persist.
 
 #### Plot Axes
 Right-clicking on one of the plot axes will display a context menu with the following options:
 
 ##### Toggle Axis Gridlines
-* Auto Scale Axis
-* Set Range
-* Logarithmic Scale
-If the plotted data contains only positive values on the selected axis,
-Checkable item
-* Edit Label
+Toggles visibility of the gridlines corresponding only to the selected axis.
+
+##### Auto Scale Axis
+Sets the range of the selected axis such that all data lies between the lower and upper limits.
+
+##### Set Range
+Displays the **Set Range Dialog**, allowing the user to specify the minimum and maximum values for the selected axis.
+
+##### Logarithmic Scale
+If the plotted data contains only positive values on the selected axis, the axis scale may be set (or unset) to be logarithmic.
+
+##### Edit Label
+Displays an input box permitting the user to edit the text used to describe the selected axis.
 
 #### Curve List Headings
 * Create Signal
