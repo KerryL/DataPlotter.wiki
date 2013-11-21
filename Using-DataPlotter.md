@@ -1,6 +1,6 @@
 ### Table of Contents
-* [Main Screen](#main-screen)
-* [Select Data Dialog](#select-data-dialog)
+* [Main Screen](Using-DataPlotter#main-screen)
+* [Select Data Dialog](Using-DataPlotter#select-data-dialog)
 * [Create Signal Dialog](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#create-signal-dialog)
 * [Frequency Response Dialog](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#frequency-response-dialog)
 * [Filter Dialog](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#filter-dialog)
@@ -138,7 +138,7 @@ Displays the [Fast Fourier Transform dialog](https://github.com/KerryL/DataPlott
 Prompts the user to enter the deisired time-shift, then plots the [selected curve shifted to the right or left, as specified](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#time-shift).
 
 ##### Plot Bit
-[Extracts a specific bit](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#derivative) from the curve and plots its value.
+[Extracts a specific bit](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#bit) from the curve and plots its value.
 
 ##### Filter Curve
 Displays the [Filter dialog](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#filter-dialog).
