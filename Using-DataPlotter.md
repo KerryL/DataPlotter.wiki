@@ -3,7 +3,11 @@
 * [Create Signal Dialog](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#create-signal-dialog)
 * [Frequency Response Dialog](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#frequency-response-dialog)
 * [Filter Dialog](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#filter-dialog)
+* [Fast Fourier Transform Dialog](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#fast-fourier-transform-dialog)
+* [Channel Operations](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#channel-operations)
 * [Math Channels](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#math-channels)
+* [Time Units](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#time-units)
+* [Curve Fitting](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter#curve-fitting)
 
 ## Main Screen
 TODO:  Insert image
@@ -39,5 +43,19 @@ TODO:  Insert image
 ## Filter Dialog
 TODO:  Insert image
 
-## Math Channels
+## Fast Fourier Transform Dialog
 TODO:  Insert image
+
+## Channel Operations
+
+### Derivative
+### Integral
+### Root-Mean-Square (RMS)
+### Time-Shifted
+### Bit
+
+## Math Channels
+
+## Time Units
+
+## Curve Fitting
