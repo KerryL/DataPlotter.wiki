@@ -214,6 +214,9 @@ TODO:  Insert image
 ### Extracting Bits
 
 ## Math Channels
+Mathematical operations can be performed on curves (or multiple curves), and the result of these operations can be added to the plot as another curve.  To add a math channel, the user can right-click on any entry in the curve list and choose [**Add Math Channel**](Using-DataPlotter#add-math-channel).  The user will be prompted to enter the desired expression.  The user can specify constant values or datasets (curve values) as part of the expression.  Datasets are specified by using square brackets around the row number of the curve.  The x-data row is row 0, the first curve is row 1, and so on.  To add 6 to every value in the third curve, for example, one would enter `6+[3]`.  Each expression must include at least one dataset.  Note that the original data is never modified - math channels are always added as new curves.
+
+In addition to addition, subtraction, multiplication and division, the following functions are defined:
 
 TODO:  Specify codes that work (log, int, ddt, etc.)
 
@@ -221,7 +224,7 @@ TODO:  Specify codes that work (log, int, ddt, etc.)
 For some operations, like [filtering](Using-DataPlotter#filter-dialog) and [Fourier Transforms](Using-DataPlotter#fast-fourier-transform-dialog), the units of the x-axis data must be know (and must be units of time).  If DataPlotter was unable to determine the time units while parsing the input file, or if the determined units are incorrect, the user can manually set the time units by right-clicking on the entry in the curve list corresponding to the time data, and choosing [**Set Time Units**](Using-DataPlotter#set-time-units).
 
 ## Curve Fitting
-Currently DataPlotter's curve fitting functionality is simplistic, and only support models that take the form of polynomials.  To fit a polynomial to a data series, right-click on the row of the curve list corresponding to the desired curve, and choose [Fit Curve](Using-DataPlotter#fit-curve).  The user will be prompted with to enter the order of the polynomial model.  The [linear least squares](http://en.wikipedia.org/wiki/Least_squares) fit to the data will be added to the plot as another curve.
+Currently DataPlotter's curve fitting functionality is simplistic, and only support models that take the form of polynomials.  To fit a polynomial to a data series, right-click on the row of the curve list corresponding to the desired curve, and choose [**Fit Curve**](Using-DataPlotter#fit-curve).  The user will be prompted with to enter the order of the polynomial model.  The [linear least squares](http://en.wikipedia.org/wiki/Least_squares) fit to the data will be added to the plot as another curve.
 
 ## Custom File Formats
 TODO
