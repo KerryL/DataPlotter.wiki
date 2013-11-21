@@ -14,7 +14,7 @@
 ## Main Screen
 ![Main Screen](http://i.imgur.com/marbgJx.png)
 
-This is the main screen in DataPlotter.  Here, you can select categories using the tabs at the top of the window, then select the units to convert from on the left, and the units to convert to on the right.  As you enter a value in the input text box, the output value is updated to reflect that value converted into your specified units.
+This is the main screen in DataPlotter.  The [buttons at the bottom left of the window](Using-DataPlotter#buttons) provide some basic functionality, but most of the functionality is accessed through [mouse interactions](Using-DataPlotter#mouse-plot-interactions) and [context menus](Using-DataPlotter#context-menus).
 
 ### Buttons
 
