@@ -1,6 +1,7 @@
 Welcome to the DataPlotter wiki!
 
 Visit [Sourceforge to download the binaries](https://sourceforge.net/projects/dataplotter/files/).
+
 ![Main Screen](http://i.imgur.com/marbgJx.png)
 
 DataPlotter was developed to provide a fast, portable and lightweight solution for viewing numerical data stored in text files.  It can also perform many basic data processing functions such as filtering, FFTs and curve fitting.
