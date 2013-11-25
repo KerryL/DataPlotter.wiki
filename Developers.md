@@ -25,6 +25,9 @@ To install FreeType2 only (included for reference only - if you installed FTGL, 
 
 `$ sudo apt-get install libfreetype6 libfreetype6-dev`
 
+OpenGL:
+`$sudo apt-get install mesa-common-dev libglu1-mesa-dev` (might be installed with FTGL, etc.?)
+
 ### Mac
 Currently not supported - but it might not take much to get it working!  If you're interested in porting to Mac, let me know.
 
