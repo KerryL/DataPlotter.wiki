@@ -10,16 +10,18 @@ Download from above links and build from source.  I used dynamic libraries for D
 
 TODO:  Add step-by-step instructions
 
+You'll need to define environment variables within MSVC++ for WXWIN (pointing to root of wxWidgets directory), FTGL (pointing to root of FTGL directory) and FREETYPE (pointing to root of FreeType2 directory)
+
 ### Linux
 For wxWidgets, currently only ANSI libraries will work.  I'm hoping that wxWidgets 3.0.0 fixes these issues, so out-of-the box wxWidgets will work, but if you want to use 2.8.x, you'll need to build the libraries from source and turn unicode off.
 
 TODO:  Add step-by-step instructions
 
-To install FTGL (this will also install freetype2):
+To install FTGL (this will also install FreeType2):
 
 `$ sudo apt-get install ftgl-dev`
 
-To install Freetype2 only (included for reference only - if you installed FTGL, doing this is not required):
+To install FreeType2 only (included for reference only - if you installed FTGL, doing this is not required):
 
 `$ sudo apt-get install libfreetype6 libfreetype6-dev`
 
