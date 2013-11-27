@@ -222,7 +222,13 @@ Mathematical operations can be performed on curves (or multiple curves), and the
 
 In addition to addition, subtraction, multiplication and division, the following functions are defined:
 
-TODO:  Specify codes that work (log, int, ddt, etc.)
+* _log10_ - base 10 logarithm
+* _int_ - integral (argument must not be a scalar)
+* _ddt_ - time derivative (argument must not be a scalar)
+* _fft_ - Fast Fourier Transform (argument must not be a scalar; FFT is computed using defaults of a single average over all time and a Hann window)
+* _log_ - natural logarithm
+* _exp_ - exponential function
+* _abs_ - absolute value
 
 ## Time Units
 For some operations, like [filtering](Using-DataPlotter#filter-dialog) and [Fourier Transforms](Using-DataPlotter#fast-fourier-transform-dialog), the units of the x-axis data must be know (and must be units of time).  If DataPlotter was unable to determine the time units while parsing the input file, or if the determined units are incorrect, the user can manually set the time units by right-clicking on the entry in the curve list corresponding to the time data, and choosing [**Set Time Units**](Using-DataPlotter#set-time-units).
