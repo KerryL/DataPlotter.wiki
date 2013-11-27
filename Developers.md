@@ -10,23 +10,47 @@ Download from above links and build from source.  I used dynamic libraries for D
 
 TODO:  Add step-by-step instructions
 
-You'll need to define environment variables within MSVC++ for WXWIN (pointing to root of wxWidgets directory), FTGL (pointing to root of FTGL directory) and FREETYPE (pointing to root of FreeType2 directory)
+After getting these libraries built, you'll need to define three environment variables.  To do this, go to the _Property Manager_ tab (bottom of Solution Explorer, by default), expand the project and a configuration (either one works), then right-click on _Microsoft.Cpp.Win32.User_ and choose _Properties_.  Go to _User Macros_, click _Add Macro_, and define the following macros.  Be sure to check _Set this macro as an environment variable in the build environment_ before clicking OK for each macro.
+
+* _WXWIN_, pointing to your root wxWidgets directory
+* _FTGL_, pointing to your root FTGL directory
+* _FREETYPE_, pointing to your root FreeType2 directory
 
 ### Linux
-For wxWidgets, currently only ANSI libraries will work.  I'm hoping that wxWidgets 3.0.0 fixes these issues, so out-of-the box wxWidgets will work, but if you want to use 2.8.x, you'll need to build the libraries from source and turn unicode off.
 
-TODO:  Add step-by-step instructions
+#### Beginners
+If you're new to Linux development, the following steps will get your system set up to build Converter and the it's dependencies.
+`$ sudo apt-get install git build-essential gnome-devel`
 
-To install FTGL (this will also install FreeType2):
+#### Building wxWidgets
+With recent versions of Ubuntu, I haven't had much luck with the pre-built packages (or they don't exist), so I always end up building wxWidgets from source.  If starting from a fresh install of Ubuntu, the entire process took about 30 minutes on a modest machine.  Here are the required steps to accomplish this:
+
+1.  Install FTGL (and by dependency, FreeType2 and OpenGL)
 
 `$ sudo apt-get install ftgl-dev`
 
-To install FreeType2 only (included for reference only - if you installed FTGL, doing this is not required):
+Freetype2 and OpenGL libraries and headers are installed with FTGL, so there is no need to specify them separately, even though they are required in order to build DataPlotter.  For reference, these are the additional packages that are installed with FTGL that are required by DataPlotter:
+```
+libfreetype6
+libfreetype6-dev
+mesa-common-dev
+libglu1-mesa-dev
+```
 
-`$ sudo apt-get install libfreetype6 libfreetype6-dev`
+2. Download the [source tarball here](http://wxwidgets.org/downloads/)
 
-OpenGL:
-`$sudo apt-get install mesa-common-dev libglu1-mesa-dev` (might be installed with FTGL, etc.?)
+wxWidgets 3.0.0 is preferred, since it handles strings properly out-of-the-box.  If you want to use 2.8.12, you'll need to add --disable-unicode to the configure flags in the next step.
+
+3.  Extract the tarball to your location of choice, then build and install the libraries and development files:
+```
+$ tar -xjf wxWidgets-3.0.0.tar.bz2
+$ cd wxWidgets-3.0.0
+$ mkdir gtk-build
+$ cd gtk-build
+$ ../configure --with-opengl
+$ make
+$ sudo make install
+```
 
 ### Mac
 Currently not supported - but it might not take much to get it working!  If you're interested in porting to Mac, let me know.
@@ -42,4 +66,9 @@ Building should be self explanatory for anyone familiar with MSVC++.  Two config
 
 ### Linux
 
-The included makefiles have targets for _make_ and _make clean_.  Currently, they are in the _DataPlotter/DataPlotter_ directory, instead of the project root.  I plan on changing this in the future.
+There is a _makefile_ and a _makfile.inc_ included in the repository.  These are set up to use the GNU toolchain.  Just type _make_ to build and _make clean_ to clean.  Compiling and liking should complete without any warnings.  By default, the object files will be put in _.obj/_ and the binary will be put in _bin/_.  You'll need to move the _customFormats.xml_ file into the same directory as the binary before running.
+
+The source and makefiles are currently stored two-directories deep in the repository (in _DataPlotter/DataPlotter_).  This is expected to change in the future.
+
+In order to execute DataPlotter on my system, I had to edit my ~/.bashrc file to include the following:
+`export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/lib`
