@@ -308,21 +308,22 @@ TODO
 TODO
 
 ## Channel Operations
+This section describes the operations that may be performed on a channel.
 
 ### Derivatives
-TODO
+The derivative function is implemented as a simple [finite difference](http://en.wikipedia.org/wiki/Finite_difference).
 
 ### Integrals
-TODO
+The integral function is implemented as a simple [right-endpoint integral](http://en.wikipedia.org/wiki/Integral#Introduction), assuming an initial value of zero.
 
 ### Root-Mean-Square
-TODO
+For more information on the Root-Mean-Square function, visit [the Wikipedia page](http://en.wikipedia.org/wiki/Root_mean_square).
 
 ### Time-Shifting
-TODO
+Applying a time-shift to the data adds an offset to the x-data of the channel.  Positive values shift the data to the right.
 
 ### Extracting Bits
-TODO
+Sometimes, if recording a status word, for example, it is desirable to see how individual bits of an integer value change over time.  The bit numbering begins with zero, so the least-significant bit is bit zero.
 
 ## Math Channels
 Mathematical operations can be performed on curves (or multiple curves), and the result of these operations can be added to the plot as another curve.  To add a math channel, the user can right-click on any entry in the curve list and choose [**Add Math Channel**](Using-DataPlotter#add-math-channel).  The user will be prompted to enter the desired expression.  The user can specify constant values or datasets (curve values) as part of the expression.  Datasets are specified by using square brackets around the row number of the curve.  The x-data row is row 0, the first curve is row 1, and so on.  To add 6 to every value in the third curve, for example, one would enter `6+[3]`.  Each expression must include at least one dataset.  Note that the original data is never modified - math channels are always added as new curves.
