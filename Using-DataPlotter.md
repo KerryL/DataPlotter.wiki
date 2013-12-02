@@ -174,31 +174,64 @@ The **Select Data** dialog gives the users the opportunity to specify which of t
 
 For convenience, it is possible to generate data for some common signal types from within DataPlotter.  To create a new signal, right-click on any row in the curve list, or the curve list heading, and select [**Create Signal**](Using-DataPlotter#create-signal).
 
+For all signals, the following fields are required:
+* _Start Time_ - The value of the time value for the first data point in the series in seconds
+* _Duration_ - The length of the signal to create in seconds
+* _Sample Rate_ - The frequency of data points in the signal in Hertz
+
 The supported signal types are listed below, along with the corresponding parameters required to define the curve.  Note that as different types are selected different text boxes will become enabled or disabled, and some text boxes will have different meanings (text box labels will change).
 
 ### Step
-TODO
+Step signals start at the _Initial Value_, then at the _Event Time_ instantaneously change to the _Final Value_.
+
+The _Event Time_ is, as the name implies, the absolute time at which the step occurs, not the time elapsed since the beginning of the signal (unless _Start Time_ is zero, in which case the elapsed time and the absolute time are the same).
 
 ### Ramp
-TODO
+Ramp signals start at the _Initial Value_, then at the _Event Time_, begin changing towards the _Final Value_ at a rate equal to _Slope_.  After reaching the _Final Value_, the curve flattens out and the ramp stops.
+
+The _Event Time_ is, as the name implies, the absolute time at which the ramp begins, not the time elapsed since the beginning of the signal (unless _Start Time_ is zero, in which case the elapsed time and the absolute time are the same).
 
 ### Sinusoid
 TODO
+* Amplitude
+* Offset
+* Frequency or Period
+* Phase Angle or Phase Delay
 
 ### Square
 TODO
+* Amplitude
+* Offset
+* Duty Cycle
+* Frequency or Period
+* Phase Angle or Phase Delay
 
 ### Triangle
 TODO
+* Amplitude or Slope
+* Offset
+* Frequency or Period
+* Phase Angle or Phase Delay
 
 ### Sawtooth
 TODO
+* Amplitude or Slope
+* Offset
+* Frequency or Period
+* Phase Angle or Phase Delay
 
 ### Chirp
 TODO
+* Amplitude
+* Offset
+* Frequency Rate (Hz/sec)
+* Initial Frequency or Initial Period
+* Phase Angle or Phase Delay
 
 ### White Noise
 TODO
+* Amplitude
+* Offset
 
 ## Frequency Response Dialog
 ![Frequency Response Filter Dialog](http://i.imgur.com/AMAQAmL.png)
