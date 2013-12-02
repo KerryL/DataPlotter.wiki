@@ -27,19 +27,19 @@ With recent versions of Ubuntu, I haven't had much luck with the pre-built packa
 
 1.  Install FTGL (and by dependency, FreeType2 and OpenGL)
 
-`$ sudo apt-get install ftgl-dev`
+   `$ sudo apt-get install ftgl-dev`
 
-Freetype2 and OpenGL libraries and headers are installed with FTGL, so there is no need to specify them separately, even though they are required in order to build DataPlotter.  For reference, these are the additional packages that are installed with FTGL that are required by DataPlotter:
-```
-libfreetype6
-libfreetype6-dev
-mesa-common-dev
-libglu1-mesa-dev
-```
+   Freetype2 and OpenGL libraries and headers are installed with FTGL, so there is no need to specify them separately, even though they are required in order to build DataPlotter.  For reference, these are the additional packages that are installed with FTGL that are required by DataPlotter:
+    ```
+    libfreetype6
+    libfreetype6-dev
+    mesa-common-dev
+    libglu1-mesa-dev
+    ```
 
 2. Download the [source tarball here](http://wxwidgets.org/downloads/)
 
-wxWidgets 3.0.0 is preferred, since it handles strings properly out-of-the-box.  If you want to use 2.8.12, you'll need to add --disable-unicode to the configure flags in the next step.
+   wxWidgets 3.0.0 is preferred, since it handles strings properly out-of-the-box.  If you want to use 2.8.12, you'll need to add --disable-unicode to the configure flags in the next step.
 
 3.  Extract the tarball to your location of choice, then build and install the libraries and development files:
 ```
