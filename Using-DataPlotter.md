@@ -182,73 +182,127 @@ For all signals, the following fields are required:
 The supported signal types are listed below, along with the corresponding parameters required to define the curve.  Note that as different types are selected different text boxes will become enabled or disabled, and some text boxes will have different meanings (text box labels will change).
 
 ### Step
+The following Step-specific fields must be specified:
+
+* _Initial Value_
+* _Final Value_
+* _Event Time_
+
 Step signals start at the _Initial Value_, then at the _Event Time_ instantaneously change to the _Final Value_.
 
 The _Event Time_ is, as the name implies, the absolute time at which the step occurs, not the time elapsed since the beginning of the signal (unless _Start Time_ is zero, in which case the elapsed time and the absolute time are the same).
 
 ### Ramp
+The following Step-specific fields must be specified:
+
+* _Initial Value_
+* _Final Value_
+* _Slope_
+* _Event Time_
+
 Ramp signals start at the _Initial Value_, then at the _Event Time_, begin changing towards the _Final Value_ at a rate equal to _Slope_.  After reaching the _Final Value_, the curve flattens out and the ramp stops.
 
 The _Event Time_ is, as the name implies, the absolute time at which the ramp begins, not the time elapsed since the beginning of the signal (unless _Start Time_ is zero, in which case the elapsed time and the absolute time are the same).
 
 ### Sinusoid
-TODO
-* Amplitude
-* Offset
-* Frequency or Period
-* Phase Angle or Phase Delay
+The following Sinusoid-specific fields must be specified:
+
+* _Amplitude_
+* _Offset_
+* _Frequency_ or _Period_
+* _Phase Angle_ or _Phase Delay_
+
+The _Amplitude_ is the peak-amplitude (half of the peak-to-peak amplitude).  The _Offset_ is the center value of the signal (equal to half of the quantity maximum value minus minimum value).
+
+Either the _Frequency_ or the _Period_ may be specified - it is not necessary to specify both.  Similarly, either the _Phase Angle_ or _Phase Delay_ may be specified.
+
+The function is implemented as `Offset + Amplitude * sin(time * Frequency + Phase Angle)`.  When _Phase Angle_ is zero, the resulting function is a pure sine funciton.  When _Phase Angle_ is 90 degrees, the resulting function is a pure cosine function.
 
 ### Square
-TODO
+The following Square-wave-specific fields must be specified:
+
 * Amplitude
 * Offset
 * Duty Cycle
 * Frequency or Period
 * Phase Angle or Phase Delay
 
+The _Amplitude_ is the peak-to-peak-amplitude (unlike the Sinusoid field).  The _Offset_ is the center value of the signal (equal to half of the quantity maximum value minus minimum value).
+
+The _Duty Cycle_ defines the percentage of time that the signal is equal to `Offset + Amplitude / 2` (the "ON" portion).  The remainder of the time the signal is equal to `Offset - Amplitude / 2` (the "OFF" portion).
+
+Either the _Frequency_ or the _Period_ may be specified - it is not necessary to specify both.  Similarly, either the _Phase Angle_ or _Phase Delay_ may be specified.  The signal's "ON" portion comes before the "OFF" portion, so a signal with a _Phase Angle_ of zero will be "ON", then "OFF."
+
 ### Triangle
-TODO
+The following Triangle-wave-specific fields must be specified:
+
 * Amplitude or Slope
 * Offset
 * Frequency or Period
 * Phase Angle or Phase Delay
+
+TODO
 
 ### Sawtooth
-TODO
+The following Sawtooth-specific fields must be specified:
+
 * Amplitude or Slope
 * Offset
 * Frequency or Period
 * Phase Angle or Phase Delay
 
-### Chirp
 TODO
+
+### Chirp
+The following Chirp-specific fields must be specified:
+
 * Amplitude
 * Offset
 * Frequency Rate (Hz/sec)
 * Initial Frequency or Initial Period
 * Phase Angle or Phase Delay
 
-### White Noise
 TODO
+
+### White Noise
+The following White Noise-specific fields must be specified:
+
 * Amplitude
 * Offset
+
+TODO
 
 ## Frequency Response Dialog
 ![Frequency Response Filter Dialog](http://i.imgur.com/AMAQAmL.png)
 
+TODO
+
 ## Filter Dialog
 ![Filter Dialog](http://i.imgur.com/HUXHWvJ.png)
+
+TODO
 
 ## Fast Fourier Transform Dialog
 ![FFT Dialog](http://i.imgur.com/gRSNwcL.png)
 
+TODO
+
 ## Channel Operations
 
 ### Derivatives
+TODO
+
 ### Integrals
+TODO
+
 ### Root-Mean-Square
+TODO
+
 ### Time-Shifting
+TODO
+
 ### Extracting Bits
+TODO
 
 ## Math Channels
 Mathematical operations can be performed on curves (or multiple curves), and the result of these operations can be added to the plot as another curve.  To add a math channel, the user can right-click on any entry in the curve list and choose [**Add Math Channel**](Using-DataPlotter#add-math-channel).  The user will be prompted to enter the desired expression.  The user can specify constant values or datasets (curve values) as part of the expression.  Datasets are specified by using square brackets around the row number of the curve.  The x-data row is row 0, the first curve is row 1, and so on.  To add 6 to every value in the third curve, for example, one would enter `6+[3]`.  Each expression must include at least one dataset.  Note that the original data is never modified - math channels are always added as new curves.
