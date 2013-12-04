@@ -52,6 +52,8 @@ $ make
 $ sudo make install
 ```
 
+If you're using wx2.8.x and configure is having trouble finding the Open GL libraries, see [this post](http://forums.wxwidgets.org/viewtopic.php?f=23&t=31201).
+
 ### Mac
 Currently not supported - but it might not take much to get it working!  If you're interested in porting to Mac, let me know.
 
