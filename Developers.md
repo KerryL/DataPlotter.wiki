@@ -52,7 +52,11 @@ $ make
 $ sudo make install
 ```
 
-If you're using wx2.8.x and configure is having trouble finding the Open GL libraries, see [this post](http://forums.wxwidgets.org/viewtopic.php?f=23&t=31201).
+If you're using wx2.8.x and configure is having trouble finding the Open GL libraries, see [this post](http://forums.wxwidgets.org/viewtopic.php?f=23&t=31201).  The post describes a solution that works for wxWidgets 2.9 and later - for wxWidgets 2.8.12, I found that adding the following line after _SEARCH_LIB_ is defined in the _configure_ file in the root wxWidgets directory (created when you executed `tar -xzf wxWidgets-2.8.12.tar.gz`), which was after line 25062 for 2.8.12:
+
+`SEARCH_LIB="${SEARCH_LIB} /usr/lib/x86_64-linux-gnu"`
+
+Of course, you'll need to adjust the path if that's not where your Open GL libraries installed to.  If you're using an older version of wxWidgets on an older OS, or a newer version on a newer OS, you should have no issues.  For me, wxWidgets 2.8.12 worked find (without the above modification) on Ubuntu 12.04, but gave me trouble in 13.10.  wxWidgets 3.0.0 worked just find with Ubuntu 13.10.
 
 ### Mac
 Currently not supported - but it might not take much to get it working!  If you're interested in porting to Mac, let me know.
