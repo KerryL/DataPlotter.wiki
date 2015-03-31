@@ -51,8 +51,11 @@ Displays a **Save As** dialog, asking where and in what format the image file sh
 ##### Export Data
 Exports all of the current plot data to a text file in the specified format.
 
-##### Toggle Gridlines
-Toggles the gridlines associated with all axes.  These changes are not stored and so do not persist.
+##### Major Gridlines
+Toggles the major gridlines associated with all axes.  These changes are not stored and so do not persist.
+
+##### Minor Gridlines
+Toggles the minor gridlines associated with all axes.  These changes are not stored and so do not persist.
 
 ##### Auto Scale
 Same as clicking [the Auto Scale button](Using-DataPlotter#buttons).
@@ -68,14 +71,20 @@ Displays a color-selection dialog permitting the user to choose a different grid
 #### Plot Axes
 Right-clicking on one of the plot axes will display a context menu with the following options:
 
-##### Toggle Axis Gridlines
-Toggles visibility of the gridlines corresponding only to the selected axis.
+##### Major Gridlines
+Toggles visibility of the major gridlines corresponding only to the selected axis.
+
+##### Minor Gridlines
+Toggles visibility of the minor gridlines corresponding only to the selected axis.
 
 ##### Auto Scale Axis
 Sets the range of the selected axis such that all data lies between the lower and upper limits.
 
 ##### Set Range
 Displays the **Set Range Dialog**, allowing the user to specify the minimum and maximum values for the selected axis.
+
+##### Set Major Resolution
+Displays a dialog allowing the user to specify the major resolution to use for the selected axis.  To switch back to automatically-calculated major resolutions, specify a resolution of 0.
 
 ##### Logarithmic Scale
 If the plotted data contains only positive values on the selected axis, the axis scale may be set (or unset) to be logarithmic.
