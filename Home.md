@@ -8,4 +8,4 @@ DataPlotter was developed to provide a fast, portable and lightweight solution f
 
 The [user's guide can be found here](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter).
 
-The current stable version is 3.15.  For instructions on compiling, please see the [developers](https://github.com/KerryL/DataPlotter/wiki/Developers) page.
+The current stable version is 3.17.  For instructions on compiling, please see the [developers](https://github.com/KerryL/DataPlotter/wiki/Developers) page.
