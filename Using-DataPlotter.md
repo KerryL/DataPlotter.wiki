@@ -109,7 +109,7 @@ Displays the [Create Signal dialog](Using-DataPlotter#create-signal-dialog).
 Displays an input box allowing the user to [specify the time units](Using-DataPlotter#time-units).
 
 ##### Scale X-Data
-Displays an input box allowing the user to specify a scale factor to apply to the X-data for all curves.  Note that this differs from (Using-DataPlotter#plot-time-scaled) in that this changes X-data for existing curves rather than generating new curves.
+Displays an input box allowing the user to specify a scale factor to apply to the X-data for all curves.  Note that this differs from [Plot Time-Scaled](Using-DataPlotter#plot-time-scaled) in that this changes X-data for existing curves rather than generating new curves.
 
 ***
 
@@ -141,7 +141,7 @@ Displays the [Fast Fourier Transform dialog](Using-DataPlotter#fast-fourier-tran
 Prompts the user to enter the desired time-shift, then plots the [selected curve shifted to the right or left, as specified](Using-DataPlotter#time-shifting).
 
 ##### Plot Time-Scaled
-Prompts the user to enter the desired scale factor, then generates a new curve with the scale factor applied to the X-data.  Note that this differs from (Using-DataPlotter#scale-x-data) in that this does not affect the X-data for existing curves.
+Prompts the user to enter the desired scale factor, then generates a new curve with the scale factor applied to the X-data.  Note that this differs from [Scale X-Data](Using-DataPlotter#scale-x-data) in that this does not affect the X-data for existing curves.
 
 ##### Plot Bit
 [Extracts a specific bit](Using-DataPlotter#extracting-bits) from the curve and plots its value.
