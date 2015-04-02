@@ -57,6 +57,9 @@ Toggles the major gridlines associated with all axes.  These changes are not sto
 ##### Minor Gridlines
 Toggles the minor gridlines associated with all axes.  These changes are not stored and so do not persist.
 
+##### Legend
+Toggles the legend on and off.  Legend displays the text in the Curve column of the plot list.
+
 ##### Auto Scale
 Same as clicking [the Auto Scale button](Using-DataPlotter#buttons).
 
