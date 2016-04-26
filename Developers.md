@@ -1,6 +1,6 @@
 ## Prerequisites
 DataPlotter depends on three different 3rd party libraries:
-* [wxWidgets](http://www.wxwidgets.org/) (currently using v2.8.12 and 3.0.0, although anything after 2.8.10 should work OK)
+* [wxWidgets](http://www.wxwidgets.org/) (v3.1.0)
 * [FreeType2](http://sourceforge.net/projects/freetype/files/freetype2/) (currently using v2.4.10, anything in the 2.4 series should be OK)
 * [FTGL](http://sourceforge.net/projects/ftgl/) (currently using v2.1.3 - I haven't tried other versions)
 
@@ -15,6 +15,7 @@ After getting these libraries built, you'll need to define three environment var
 * _WXWIN_, pointing to your root wxWidgets directory
 * _FTGL_, pointing to your root FTGL directory
 * _FREETYPE_, pointing to your root FreeType2 directory
+* _OPENGL_, pointing to the location of your OpenGL v3.3+ headers (if not already on your path)
 
 ### Linux
 
@@ -39,12 +40,12 @@ With recent versions of Ubuntu, I haven't had much luck with the pre-built packa
 
 2. Download the [source tarball here](http://wxwidgets.org/downloads/)
 
-   wxWidgets 3.0.0 is preferred, since it handles strings properly out-of-the-box.  If you want to use 2.8.12, you'll need to add --disable-unicode to the configure flags in the next step.
+   wxWidgets 3.1.0 is required to support modern OpenGL functionality.
 
 3.  Extract the tarball to your location of choice, then build and install the libraries and development files:
 ```
-$ tar -xjf wxWidgets-3.0.0.tar.bz2
-$ cd wxWidgets-3.0.0
+$ tar -xjf wxWidgets-3.1.0.tar.bz2
+$ cd wxWidgets-3.1.0
 $ mkdir gtk-build
 $ cd gtk-build
 $ ../configure --with-opengl
@@ -56,7 +57,7 @@ If you're using wx2.8.x and configure is having trouble finding the Open GL libr
 
 `SEARCH_LIB="${SEARCH_LIB} /usr/lib/x86_64-linux-gnu"`
 
-Of course, you'll need to adjust the path if that's not where your Open GL libraries installed to.  If you're using an older version of wxWidgets on an older OS, or a newer version on a newer OS, you should have no issues.  For me, wxWidgets 2.8.12 worked find (without the above modification) on Ubuntu 12.04, but gave me trouble in 13.10.  wxWidgets 3.0.0 worked just find with Ubuntu 13.10.
+Of course, you'll need to adjust the path if that's not where your Open GL libraries installed to.  If you're using an older version of wxWidgets on an older OS, or a newer version on a newer OS, you should have no issues.  For me, wxWidgets 2.8.12 worked find (without the above modification) on Ubuntu 12.04, but gave me trouble in 13.10.  wxWidgets 3.1.0 worked just find with Ubuntu 13.10.
 
 ### Mac
 Currently not supported - but it might not take much to get it working!  If you're interested in porting to Mac, let me know.
