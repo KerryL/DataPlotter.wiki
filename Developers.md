@@ -15,6 +15,7 @@ After getting these libraries built, you'll need to define three environment var
 * _WXWIN_, pointing to your root wxWidgets directory
 * _FREETYPE_, pointing to your root FreeType2 directory
 * _OPENGL_, pointing to the location of your OpenGL v3.3+ headers (if not already on your path)
+* _GLEW_, pointing to your GLEW install directory
 
 ### Linux
 
