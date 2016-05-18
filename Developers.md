@@ -2,7 +2,6 @@
 DataPlotter depends on three different 3rd party libraries:
 * [wxWidgets](http://www.wxwidgets.org/) (v3.1.0)
 * [FreeType2](http://sourceforge.net/projects/freetype/files/freetype2/) (currently using v2.4.10, anything in the 2.4 series should be OK)
-* [FTGL](http://sourceforge.net/projects/ftgl/) (currently using v2.1.3 - I haven't tried other versions)
 
 ### Windows
 
@@ -13,7 +12,6 @@ TODO:  Add step-by-step instructions
 After getting these libraries built, you'll need to define three environment variables.  To do this, go to the _Property Manager_ tab (bottom of Solution Explorer, by default), expand the project and a configuration (either one works), then right-click on _Microsoft.Cpp.Win32.User_ and choose _Properties_.  Go to _User Macros_, click _Add Macro_, and define the following macros.  Be sure to check _Set this macro as an environment variable in the build environment_ before clicking OK for each macro.
 
 * _WXWIN_, pointing to your root wxWidgets directory
-* _FTGL_, pointing to your root FTGL directory
 * _FREETYPE_, pointing to your root FreeType2 directory
 * _OPENGL_, pointing to the location of your OpenGL v3.3+ headers (if not already on your path)
 
@@ -26,17 +24,9 @@ If you're new to Linux development, the following steps will get your system set
 #### Building wxWidgets
 With recent versions of Ubuntu, I haven't had much luck with the pre-built packages (or they don't exist), so I always end up building wxWidgets from source.  If starting from a fresh install of Ubuntu, the entire process took about 30 minutes on a modest machine.  Here are the required steps to accomplish this:
 
-1.  Install FTGL (and by dependency, FreeType2 and OpenGL)
+1.  Install FreeType2 and OpenGL headers
 
-   `$ sudo apt-get install ftgl-dev`
-
-   Freetype2 and OpenGL libraries and headers are installed with FTGL, so there is no need to specify them separately, even though they are required in order to build DataPlotter.  For reference, these are the additional packages that are installed with FTGL that are required by DataPlotter:
-    ```
-    libfreetype6
-    libfreetype6-dev
-    mesa-common-dev
-    libglu1-mesa-dev
-    ```
+   `$ sudo apt-get install libfreetype6 libfreetype6-dev mesa-common-dev libglu1-mesa-dev`
 
 2. Download the [source tarball here](http://wxwidgets.org/downloads/)
 
