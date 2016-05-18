@@ -52,12 +52,8 @@ If you're using wx2.8.x and configure is having trouble finding the Open GL libr
 Of course, you'll need to adjust the path if that's not where your Open GL libraries installed to.  If you're using an older version of wxWidgets on an older OS, or a newer version on a newer OS, you should have no issues.  For me, wxWidgets 2.8.12 worked find (without the above modification) on Ubuntu 12.04, but gave me trouble in 13.10.  wxWidgets 3.1.0 worked just find with Ubuntu 13.10.
 
 #### Getting GLEW
-The easiest way to get GLEW is to clone it from github.
-```
-$ git clone https://github.com/nigels-com/glew.git glew
-$ cd glew
-$ 
-```
+Do this to install GLEW:
+`$ sudo apt-get install libglew1.6-dev`
 
 ### Mac
 Currently not supported - but it might not take much to get it working!  If you're interested in porting to Mac, let me know.
