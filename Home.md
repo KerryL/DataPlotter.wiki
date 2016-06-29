@@ -1,6 +1,6 @@
 Welcome to the DataPlotter wiki!
 
-Visit [Sourceforge to download the binaries](https://sourceforge.net/projects/dataplotter/files/).
+[Download the latest version here.](https://github.com/KerryL/DataPlotter/releases/latest)
 
 ![Main Screen](http://i.imgur.com/marbgJx.png)
 
@@ -8,4 +8,4 @@ DataPlotter was developed to provide a fast, portable and lightweight solution f
 
 The [user's guide can be found here](https://github.com/KerryL/DataPlotter/wiki/Using-DataPlotter).
 
-The current stable version is 3.19.  For instructions on compiling, please see the [developers](https://github.com/KerryL/DataPlotter/wiki/Developers) page.
+The current stable version is 3.20.  For instructions on compiling, please see the [developers](https://github.com/KerryL/DataPlotter/wiki/Developers) page.
