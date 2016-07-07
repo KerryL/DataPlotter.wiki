@@ -1,5 +1,5 @@
 ## Prerequisites
-DataPlotter depends on three different 3rd party libraries:
+DataPlotter depends on these 3rd party libraries:
 * [wxWidgets](http://www.wxwidgets.org/) (v3.1.0)
 * [FreeType2](http://sourceforge.net/projects/freetype/files/freetype2/) (currently using v2.4.10, anything in the 2.4 series should be OK)
 * [GLEW](http://glew.sourceforge.net/) (v1.13.0)
@@ -10,7 +10,7 @@ Download from above links and build from source.  I used dynamic libraries for D
 
 TODO:  Add step-by-step instructions
 
-After getting these libraries built, you'll need to define three environment variables.  To do this, go to the _Property Manager_ tab (bottom of Solution Explorer, by default), expand the project and a configuration (either one works), then right-click on _Microsoft.Cpp.Win32.User_ and choose _Properties_.  Go to _User Macros_, click _Add Macro_, and define the following macros.  Be sure to check _Set this macro as an environment variable in the build environment_ before clicking OK for each macro.
+After getting these libraries built, you'll need to define some environment variables.  To do this, go to the _Property Manager_ tab (bottom of Solution Explorer, by default), expand the project and a configuration (either one works), then right-click on _Microsoft.Cpp.Win32.User_ and choose _Properties_.  Go to _User Macros_, click _Add Macro_, and define the following macros.  Be sure to check _Set this macro as an environment variable in the build environment_ before clicking OK for each macro.
 
 * _WXWIN_, pointing to your root wxWidgets directory
 * _FREETYPE_, pointing to your root FreeType2 directory
