@@ -20,7 +20,7 @@ After getting these libraries built, you'll need to define three environment var
 ### Linux
 
 #### Beginners
-If you're new to Linux development, the following steps will get your system set up to build Converter and the it's dependencies.
+If you're new to Linux development, the following steps will get your system set up to build DataPlotter and it's dependencies.
 `$ sudo apt-get install git build-essential gnome-devel`
 
 #### Building wxWidgets
