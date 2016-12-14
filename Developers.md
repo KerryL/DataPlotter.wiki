@@ -60,9 +60,11 @@ Unless you're new to GitHub, you probably know what to do here.  It's easy:
 `$ git clone https://github.com/KerryL/DataPlotter.git`
 
 Since DataPlotter requires [LibPlot2D](https://github.com/KerryL/LibPlot2D), you'll also need to clone and build it:
-`$ git clone https://github.com/KerryL/LibPlot2D.git`
-`$ cd LibPlot2D`
-`$ make`
+```
+$ git clone https://github.com/KerryL/LibPlot2D.git
+$ cd LibPlot2D
+$ make
+```
 
 ## Building
 ### Windows
