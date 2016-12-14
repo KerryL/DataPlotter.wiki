@@ -16,6 +16,7 @@ After getting these libraries built, you'll need to define some environment vari
 * _FREETYPE_, pointing to your root FreeType2 directory
 * _OPENGL_, pointing to the location of your OpenGL v3.3+ headers (if not already on your path)
 * _GLEW_, pointing to your GLEW install directory
+* _LIBPLOT2D_, pointing to your LibPlot2D directory
 
 ### Linux
 
@@ -57,6 +58,11 @@ Currently not supported - but it might not take much to get it working!  If you'
 ## Getting the source
 Unless you're new to GitHub, you probably know what to do here.  It's easy:
 `$ git clone https://github.com/KerryL/DataPlotter.git`
+
+Since DataPlotter requires [LibPlot2D](https://github.com/KerryL/LibPlot2D), you'll also need to clone and build it:
+`$ git clone https://github.com/KerryL/LibPlot2D.git`
+`$ cd LibPlot2D`
+`$ make`
 
 ## Building
 ### Windows
