@@ -64,6 +64,7 @@ Since DataPlotter requires [LibPlot2D](https://github.com/KerryL/LibPlot2D), you
 $ git clone https://github.com/KerryL/LibPlot2D.git
 $ cd LibPlot2D
 $ make
+$ sudo make install
 ```
 
 ## Building
